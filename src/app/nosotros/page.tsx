@@ -88,6 +88,18 @@ export default function Nosotros() {
         </dl>
       </section>
 
+      <section className="rounded-2xl bg-green-50 p-5">
+        <h2 className="text-lg font-bold">
+          {nosotros.disenoConProposito.titulo}
+        </h2>
+        <p className="mt-2 text-2xl font-bold text-green-800">
+          {nosotros.disenoConProposito.lema}
+        </p>
+        <p className="mt-2 text-zinc-800">
+          {nosotros.disenoConProposito.texto}
+        </p>
+      </section>
+
       <section>
         <h2 className="text-lg font-bold">Más sobre VERde</h2>
         <ul className="mt-3 space-y-3">

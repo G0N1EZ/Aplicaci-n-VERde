@@ -8,6 +8,7 @@ import type {
   Capsula,
   CapsulaBiblioteca,
   GrupoAliados,
+  Nosotros,
   Privacidad,
   Reporte,
 } from "@/types";
@@ -18,4 +19,4 @@ export const capsulas = capsulasJson as Capsula[];
 export const biblioteca = bibliotecaJson as CapsulaBiblioteca[];
 export const aliados = aliadosJson as GrupoAliados[];
 export const privacidad = privacidadJson as Privacidad;
-export const nosotros = nosotrosJson;
+export const nosotros = nosotrosJson as Nosotros;

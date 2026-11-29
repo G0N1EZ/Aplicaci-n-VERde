@@ -25,5 +25,10 @@
     { "nombre": "Colaboración", "texto": "Los problemas comunes se enfrentan en conjunto." },
     { "nombre": "Respeto", "texto": "Se reportan problemas, no personas." },
     { "nombre": "Cuidado", "texto": "La seguridad de quien reporta va primero." }
-  ]
+  ],
+  "disenoConProposito": {
+    "titulo": "Diseño con propósito",
+    "lema": "Del EGO al ECO",
+    "texto": "Creemos que la economía y la tecnología deben estar al servicio de la vida. Por eso VERde no te ve como un consumidor aislado, sino como parte de una red viva e interdependiente."
+  }
 }

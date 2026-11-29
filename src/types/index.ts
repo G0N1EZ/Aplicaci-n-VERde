@@ -40,6 +40,13 @@ export type Capsula = {
   titulo: string;
   contenido: string;
   duracion: number; // minutos de lectura
+  ods: Ods[]; // Objetivos de Desarrollo Sostenible relacionados
+};
+
+// Objetivo de Desarrollo Sostenible (ONU), por ejemplo { numero: 6, nombre: "Agua limpia y saneamiento" }.
+export type Ods = {
+  numero: number;
+  nombre: string;
 };
 
 // --- Páginas institucionales
@@ -58,6 +65,16 @@ export type GrupoAliados = {
   grupo: string;
   rol: string;
   aliados: { nombre: string; estado: EstadoAliado }[];
+};
+
+export type Nosotros = {
+  lema: string;
+  bajada: string;
+  mision: string;
+  vision: string;
+  pilares: { letra: string; nombre: string; texto: string }[];
+  valores: { nombre: string; texto: string }[];
+  disenoConProposito: { titulo: string; lema: string; texto: string };
 };
 
 export type Privacidad = {

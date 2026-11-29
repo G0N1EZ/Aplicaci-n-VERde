@@ -9,6 +9,7 @@ import { capsulas } from "@/lib/datos";
 import { formatearFecha } from "@/lib/fechas";
 import Encabezado from "./Encabezado";
 import LineaDeTiempo from "./LineaDeTiempo";
+import LineaOds from "./LineaOds";
 import SinReporte from "./SinReporte";
 
 type Props = {
@@ -111,6 +112,9 @@ export default function DetalleReporte({ id, desdePanel }: Props) {
               <p className="mt-2 leading-relaxed text-zinc-800">
                 {capsula.contenido}
               </p>
+              <div className="mt-3">
+                <LineaOds ods={capsula.ods} />
+              </div>
             </section>
           )}
 

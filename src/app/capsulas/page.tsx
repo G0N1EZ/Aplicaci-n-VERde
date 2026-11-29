@@ -2,9 +2,16 @@ import type { Metadata } from "next";
 import AvisoBorrador from "@/components/AvisoBorrador";
 import Pagina from "@/components/Pagina";
 import { CATEGORIAS } from "@/lib/categorias";
-import { biblioteca } from "@/lib/datos";
+import LineaOds from "@/components/LineaOds";
+import { biblioteca, capsulas } from "@/lib/datos";
+import type { Categoria } from "@/types";
 
 export const metadata: Metadata = { title: "Cápsulas | VERde" };
+
+// Los ODS se definen una vez por categoría, en data/capsulas.json.
+function odsDe(categoria: Categoria) {
+  return capsulas.find((c) => c.categoria === categoria)?.ods ?? [];
+}
 
 // Contenido FALSO a propósito: se reemplaza en data/biblioteca.json
 // cuando el grupo grabe las cápsulas.
@@ -35,6 +42,9 @@ export default function Capsulas() {
               </p>
               <h2 className="text-lg font-bold">{c.titulo}</h2>
               <p className="text-sm text-zinc-700">{c.descripcion}</p>
+              <div className="mt-1">
+                <LineaOds ods={odsDe(c.categoria)} />
+              </div>
             </li>
           );
         })}
