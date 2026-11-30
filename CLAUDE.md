@@ -30,7 +30,7 @@ Prototipo web **mobile-first** de una app comunitaria de reporte ambiental georr
 - Los cambios de estado del panel (`/panel`) se guardan aparte en el `localStorage` y se aplican sobre los reportes; los JSON no se modifican. "Respuesta promedio" = días desde Recibido hasta En revisión.
 - El contenido institucional es un **borrador**: misión, visión, pilares VER, valores, protocolos éticos, aliados y biblioteca de cápsulas se reemplazan con lo que defina el grupo. `data/LEEME.md` dice qué falta. Mantener `<AvisoBorrador>` hasta tener el texto definitivo.
 - `privacidad.json` debe describir lo que la app hace de verdad: actualizarlo si cambia cómo se guardan o envían datos.
-- No mostrar organizaciones reales como aliadas sin confirmación del equipo.
+- No mostrar organizaciones reales como aliadas sin confirmación del equipo. El equipo autorizó mostrar las que están en `data/aliados.json` **solo con el estado `potencial`** (etiqueta "Aliado potencial · sin contacto aún"), sin logos. Pasar una a `en_conversacion` o `confirmado`, o agregar otra organización real, requiere que el equipo lo confirme.
 - No activar `cacheComponents` en `next.config.ts`: rompe el mapa al volver desde otra pantalla (react-leaflet no recrea el mapa).
 - No borrar `README.md`, `LICENSE` ni `.git`.
 

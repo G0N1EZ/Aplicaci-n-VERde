@@ -59,7 +59,12 @@ export type CapsulaBiblioteca = {
   descripcion: string;
 };
 
-export type EstadoAliado = "ficticio" | "en_conversacion" | "confirmado";
+// "potencial": organización real que aún no hemos contactado.
+export type EstadoAliado =
+  | "ficticio"
+  | "potencial"
+  | "en_conversacion"
+  | "confirmado";
 
 export type GrupoAliados = {
   grupo: string;
@@ -74,6 +79,11 @@ export type Nosotros = {
   vision: string;
   pilares: { letra: string; nombre: string; texto: string }[];
   valores: { nombre: string; texto: string }[];
+  organizacion: { titulo: string; texto: string };
+  financiamiento: {
+    titulo: string;
+    puntos: { quien: string; texto: string }[];
+  };
   disenoConProposito: { titulo: string; lema: string; texto: string };
 };
 

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import AvisoBorrador from "@/components/AvisoBorrador";
 import Pagina from "@/components/Pagina";
 import { privacidad } from "@/lib/datos";
 
@@ -26,13 +25,7 @@ export default function Privacidad() {
 
       <section>
         <h2 className="text-lg font-bold">Protocolos éticos</h2>
-        <div className="mt-3">
-          <AvisoBorrador titulo="Por redactar">
-            Aquí van los protocolos del grupo. Los temas son una sugerencia y
-            todavía no hay ninguno vigente.
-          </AvisoBorrador>
-        </div>
-        <ul className="mt-4 space-y-3">
+        <ul className="mt-3 space-y-3">
           {privacidad.protocolos.map((p) => (
             <li
               key={p.titulo}

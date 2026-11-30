@@ -26,6 +26,27 @@
     { "nombre": "Respeto", "texto": "Se reportan problemas, no personas." },
     { "nombre": "Cuidado", "texto": "La seguridad de quien reporta va primero." }
   ],
+  "organizacion": {
+    "titulo": "Qué tipo de organización somos",
+    "texto": "VERde es una empresa con propósito: una SpA que busca certificarse como Empresa B. Elegimos ser empresa porque mantener la app activa cuesta (servidores, desarrollo y coordinación jurídica), y necesitamos ingresos propios y estables, sin depender de donaciones ni voluntarios. Las utilidades se reinvierten primero en la app."
+  },
+  "financiamiento": {
+    "titulo": "Cómo nos financiamos",
+    "puntos": [
+      {
+        "quien": "Vecinos y juntas de vecinos",
+        "texto": "Usan VERde gratis. Nunca le cobramos a quien denuncia."
+      },
+      {
+        "quien": "Municipios",
+        "texto": "Contratan el Plan Comunal, que incluye el panel de gestión, los indicadores y la capacitación."
+      },
+      {
+        "quien": "Empresas",
+        "texto": "Pueden patrocinar cápsulas educativas. Nunca hay publicidad dentro de la app."
+      }
+    ]
+  },
   "disenoConProposito": {
     "titulo": "Diseño con propósito",
     "lema": "Del EGO al ECO",

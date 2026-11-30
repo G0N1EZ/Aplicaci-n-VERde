@@ -3,30 +3,47 @@
     "grupo": "Municipios",
     "rol": "Reciben los reportes y actualizan su estado desde el panel.",
     "aliados": [
-      { "nombre": "Municipio Ejemplo Norte", "estado": "ficticio" },
-      { "nombre": "Municipio Ejemplo Sur", "estado": "ficticio" }
+      { "nombre": "Maipú", "estado": "potencial" },
+      { "nombre": "Huechuraba", "estado": "potencial" },
+      { "nombre": "Ñuñoa", "estado": "potencial" }
     ]
   },
   {
     "grupo": "Clínicas jurídicas",
     "rol": "Orientan a las personas sobre qué opciones tienen.",
     "aliados": [
-      { "nombre": "Clínica Jurídica Ejemplo", "estado": "ficticio" }
+      { "nombre": "Clínica Jurídica Derecho UC", "estado": "potencial" },
+      {
+        "nombre": "Clínica de Derecho Ambiental y Resolución de Conflictos, U. de Chile",
+        "estado": "potencial"
+      },
+      { "nombre": "Clínica Jurídica UDD", "estado": "potencial" }
     ]
   },
   {
     "grupo": "Juntas de vecinos",
     "rol": "Validan los reportes y los acercan al municipio.",
     "aliados": [
-      { "nombre": "JJVV Barrio Ejemplo", "estado": "ficticio" },
-      { "nombre": "JJVV Villa Ejemplo", "estado": "ficticio" }
+      { "nombre": "Juntas de vecinos de las comunas piloto", "estado": "potencial" }
     ]
   },
   {
     "grupo": "ONG",
     "rol": "Aportan conocimiento ambiental y revisan las cápsulas.",
     "aliados": [
-      { "nombre": "ONG Ejemplo Verde", "estado": "ficticio" }
+      { "nombre": "ONG FIMA (Fiscalía del Medio Ambiente)", "estado": "potencial" },
+      { "nombre": "Fundación Terram", "estado": "potencial" },
+      { "nombre": "Chile Sustentable", "estado": "potencial" }
+    ]
+  },
+  {
+    "grupo": "Instituciones",
+    "rol": "Instancias formales a las que se orienta un caso y apoyo para partir.",
+    "aliados": [
+      { "nombre": "Superintendencia del Medio Ambiente", "estado": "potencial" },
+      { "nombre": "Tribunales Ambientales", "estado": "potencial" },
+      { "nombre": "Juzgados de Policía Local", "estado": "potencial" },
+      { "nombre": "Corfo", "estado": "potencial" }
     ]
   }
 ]

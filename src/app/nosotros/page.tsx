@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import AvisoBorrador from "@/components/AvisoBorrador";
 import Pagina from "@/components/Pagina";
 import { nosotros } from "@/lib/datos";
 
@@ -15,7 +14,7 @@ const ENLACES = [
   {
     href: "/aliados",
     titulo: "Aliados",
-    texto: "Municipios, clínicas jurídicas, JJVV y ONG.",
+    texto: "Municipios, clínicas jurídicas, JJVV, ONG e instituciones.",
   },
   {
     href: "/panel",
@@ -40,11 +39,6 @@ export default function Nosotros() {
           Ver el mapa
         </Link>
       </section>
-
-      <AvisoBorrador titulo="Borrador">
-        La misión, la visión, los pilares y los valores son una propuesta. El
-        grupo debe revisarlos y reemplazarlos.
-      </AvisoBorrador>
 
       <section>
         <h2 className="text-lg font-bold">Misión</h2>
@@ -86,6 +80,26 @@ export default function Nosotros() {
             </div>
           ))}
         </dl>
+      </section>
+
+      <section>
+        <h2 className="text-lg font-bold">{nosotros.organizacion.titulo}</h2>
+        <p className="mt-1 text-zinc-800">{nosotros.organizacion.texto}</p>
+      </section>
+
+      <section>
+        <h2 className="text-lg font-bold">{nosotros.financiamiento.titulo}</h2>
+        <ul className="mt-3 space-y-3">
+          {nosotros.financiamiento.puntos.map((p) => (
+            <li
+              key={p.quien}
+              className="rounded-2xl border-2 border-zinc-200 p-4"
+            >
+              <h3 className="font-bold">{p.quien}</h3>
+              <p className="mt-1 text-zinc-700">{p.texto}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="rounded-2xl bg-green-50 p-5">

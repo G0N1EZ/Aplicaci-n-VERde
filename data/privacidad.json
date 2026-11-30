@@ -30,11 +30,29 @@
     }
   ],
   "protocolos": [
-    { "titulo": "Consentimiento informado", "texto": null },
-    { "titulo": "Protección de quien reporta", "texto": null },
-    { "titulo": "Fotos de personas, niñas, niños y adolescentes", "texto": null },
-    { "titulo": "Reportes falsos o malintencionados", "texto": null },
-    { "titulo": "Conservación y eliminación de datos", "texto": null },
-    { "titulo": "Derivación a municipios y clínicas jurídicas", "texto": null }
+    {
+      "titulo": "Consentimiento informado",
+      "texto": "Antes de publicar, explicamos qué se verá en el mapa (categoría, foto, lugar, comuna, descripción y fecha) y qué no. Para reportar no se piden cuenta, nombre, correo ni teléfono."
+    },
+    {
+      "titulo": "Protección de quien reporta",
+      "texto": "El reporte anónimo no guarda ningún dato del autor. El municipio y las juntas de vecinos ven los casos, nunca la identidad de quien reportó."
+    },
+    {
+      "titulo": "Fotos de personas, niñas, niños y adolescentes",
+      "texto": "Antes de guardar una foto borramos su información oculta, como el GPS. Pedimos evitar que se vean rostros y patentes. En el piloto, también pediremos fotografiar el problema y no a las personas, y nunca a menores de edad."
+    },
+    {
+      "titulo": "Reportes falsos o malintencionados",
+      "texto": "Se reportan problemas, no personas. En el piloto, antes de derivar un caso la comunidad lo validará con sus apoyos, y los reportes que acusen a alguien en particular no se derivarán."
+    },
+    {
+      "titulo": "Conservación y eliminación de datos",
+      "texto": "Guardamos solo lo necesario para seguir cada caso. En el piloto, los datos de contacto entregados para orientación jurídica se eliminarán al cerrar el caso."
+    },
+    {
+      "titulo": "Derivación a municipios y clínicas jurídicas",
+      "texto": "El municipio recibe el caso sin datos personales. En el piloto, la clínica jurídica recibirá tu contacto solo si lo autorizas expresamente en el formulario de orientación."
+    }
   ]
 }
